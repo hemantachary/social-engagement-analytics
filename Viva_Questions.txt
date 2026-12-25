@@ -1,0 +1,10 @@
+1. What is the project goal? Demonstrate integrated social engagement analytics.
+2. Why use synthetic data? Reproducible offline demonstration without collecting personal data.
+3. What is the viral score? A weighted engagement proxy, not a universal virality measure.
+4. Why Random Forest? It models nonlinear relationships and interactions.
+5. What is MAE? Mean absolute difference between predicted and actual scores.
+6. Is the NLP model trained? No, it is a keyword heuristic.
+7. Why Welch test? It allows unequal group variances.
+8. Are the comparisons causal? No, the simulated data are not a real randomized experiment.
+9. What is the forecast? A simple recent-average baseline.
+10. What are limitations? Synthetic data, no live API, unvalidated NLP and limited forecasting.
